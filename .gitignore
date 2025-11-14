@@ -1,0 +1,25 @@
+# Bazel
+bazel-*
+.bazelrc.local
+
+# Build artifacts
+*.so
+*.dylib
+*.a
+*.o
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Testing
+test_output/
+*.log
+
+# Temporary
+tmp/
+temp/
